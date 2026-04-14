@@ -44,7 +44,7 @@ pip install numpy pandas matplotlib scikit-learn filterpy imageio imageio-ffmpeg
 
 ---
 
-## 2. Prepare Dataset
+## 2. Dataset (***Due to large file size, the dataset  cannot be upload due to github memory limit***)
 - Create a folder named ```dataset``` in the project root.
 - Add the provided dataset folders and CSV files inside the dataset directory.
 - The folder structure should look like this
@@ -58,7 +58,6 @@ dataset/
     192.168.26.26_2020-11-25_20-01-45_frame-2414_part_3/
     192.168.26.26_2020-11-25_20-01-45_frame-2566_part_4/
 ```
-<mark style="background-color:rgb(242, 255, 0)">Due to large file size, the dataset  cannot be upload due to github memory limit</mark>
 
 ## Architecture Overview
 
